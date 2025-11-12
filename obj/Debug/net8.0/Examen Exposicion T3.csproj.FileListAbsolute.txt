@@ -1,0 +1,28 @@
+C:\Users\RODRIGO\OneDrive\Escritorio\Examen Exposicion T3\obj\Debug\net8.0\Examen Exposicion T3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RODRIGO\OneDrive\Escritorio\Examen Exposicion T3\obj\Debug\net8.0\Examen Exposicion T3.AssemblyInfoInputs.cache
+C:\Users\RODRIGO\OneDrive\Escritorio\Examen Exposicion T3\obj\Debug\net8.0\Examen Exposicion T3.AssemblyInfo.cs
+C:\Users\RODRIGO\OneDrive\Escritorio\Examen Exposicion T3\obj\Debug\net8.0\Examen Exposicion T3.csproj.CoreCompileInputs.cache
+C:\Users\RODRIGO\OneDrive\Escritorio\Examen Exposicion T3\bin\Debug\net8.0\Examen Exposicion T3.exe
+C:\Users\RODRIGO\OneDrive\Escritorio\Examen Exposicion T3\bin\Debug\net8.0\Examen Exposicion T3.deps.json
+C:\Users\RODRIGO\OneDrive\Escritorio\Examen Exposicion T3\bin\Debug\net8.0\Examen Exposicion T3.runtimeconfig.json
+C:\Users\RODRIGO\OneDrive\Escritorio\Examen Exposicion T3\bin\Debug\net8.0\Examen Exposicion T3.dll
+C:\Users\RODRIGO\OneDrive\Escritorio\Examen Exposicion T3\bin\Debug\net8.0\Examen Exposicion T3.pdb
+C:\Users\RODRIGO\OneDrive\Escritorio\Examen Exposicion T3\obj\Debug\net8.0\Examen Exposicion T3.dll
+C:\Users\RODRIGO\OneDrive\Escritorio\Examen Exposicion T3\obj\Debug\net8.0\refint\Examen Exposicion T3.dll
+C:\Users\RODRIGO\OneDrive\Escritorio\Examen Exposicion T3\obj\Debug\net8.0\Examen Exposicion T3.pdb
+C:\Users\RODRIGO\OneDrive\Escritorio\Examen Exposicion T3\obj\Debug\net8.0\Examen Exposicion T3.genruntimeconfig.cache
+C:\Users\RODRIGO\OneDrive\Escritorio\Examen Exposicion T3\obj\Debug\net8.0\ref\Examen Exposicion T3.dll
+D:\CICLO II\FUNDAMENTOS DE ALGORITMOS\Semana 13\Examen Exposicion T3\bin\Debug\net8.0\Examen Exposicion T3.exe
+D:\CICLO II\FUNDAMENTOS DE ALGORITMOS\Semana 13\Examen Exposicion T3\bin\Debug\net8.0\Examen Exposicion T3.deps.json
+D:\CICLO II\FUNDAMENTOS DE ALGORITMOS\Semana 13\Examen Exposicion T3\bin\Debug\net8.0\Examen Exposicion T3.runtimeconfig.json
+D:\CICLO II\FUNDAMENTOS DE ALGORITMOS\Semana 13\Examen Exposicion T3\bin\Debug\net8.0\Examen Exposicion T3.dll
+D:\CICLO II\FUNDAMENTOS DE ALGORITMOS\Semana 13\Examen Exposicion T3\bin\Debug\net8.0\Examen Exposicion T3.pdb
+D:\CICLO II\FUNDAMENTOS DE ALGORITMOS\Semana 13\Examen Exposicion T3\obj\Debug\net8.0\Examen Exposicion T3.GeneratedMSBuildEditorConfig.editorconfig
+D:\CICLO II\FUNDAMENTOS DE ALGORITMOS\Semana 13\Examen Exposicion T3\obj\Debug\net8.0\Examen Exposicion T3.AssemblyInfoInputs.cache
+D:\CICLO II\FUNDAMENTOS DE ALGORITMOS\Semana 13\Examen Exposicion T3\obj\Debug\net8.0\Examen Exposicion T3.AssemblyInfo.cs
+D:\CICLO II\FUNDAMENTOS DE ALGORITMOS\Semana 13\Examen Exposicion T3\obj\Debug\net8.0\Examen Exposicion T3.csproj.CoreCompileInputs.cache
+D:\CICLO II\FUNDAMENTOS DE ALGORITMOS\Semana 13\Examen Exposicion T3\obj\Debug\net8.0\Examen Exposicion T3.dll
+D:\CICLO II\FUNDAMENTOS DE ALGORITMOS\Semana 13\Examen Exposicion T3\obj\Debug\net8.0\refint\Examen Exposicion T3.dll
+D:\CICLO II\FUNDAMENTOS DE ALGORITMOS\Semana 13\Examen Exposicion T3\obj\Debug\net8.0\Examen Exposicion T3.pdb
+D:\CICLO II\FUNDAMENTOS DE ALGORITMOS\Semana 13\Examen Exposicion T3\obj\Debug\net8.0\Examen Exposicion T3.genruntimeconfig.cache
+D:\CICLO II\FUNDAMENTOS DE ALGORITMOS\Semana 13\Examen Exposicion T3\obj\Debug\net8.0\ref\Examen Exposicion T3.dll
